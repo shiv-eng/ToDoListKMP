@@ -29,10 +29,6 @@ A ToDo List application built using Kotlin Multiplatform (KMP) and Jetpack Compo
 ![todo - Copy](https://github.com/shiv-eng/ToDoListKMP/assets/59472647/67697064-3cf7-4461-ad42-03ee8a0b2faf)
 ![todo3 - Copy](https://github.com/shiv-eng/ToDoListKMP/assets/59472647/755b7b29-1b57-43a4-969a-4c3a2dd89e36)
 
-## About Me
+## Author
 
- Hi! My name is Shivangi Mundra, I work as a Software Developer and like to expand my skill set in my spare time.
-
-If you have any questions or want to connect, feel free to reach out to me on :
-
-- [LinkedIn](https://www.linkedin.com/in/shivangi-mundra-9a31b65b/)
+Built by [Shivangi Mundra](https://github.com/shiv-eng), Senior Android Engineer. More of my work is on [my GitHub profile](https://github.com/shiv-eng) and [LinkedIn](https://www.linkedin.com/in/shivangimundra/).
